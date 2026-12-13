@@ -1,12 +1,12 @@
 {
   "station": "Bastians Wetterstation Steinach",
-  "stand": "13.12.2026 05:30 Uhr",
+  "stand": "13.12.2026 05:45 Uhr",
   "messwerte": {
-    "temperatur_celsius": 1.2,
+    "temperatur_celsius": 1.5,
     "luftfeuchtigkeit_prozent": 92,
-    "windgeschwindigkeit_kmh": 12.96,
-    "boengeschwindigkeit_kmh": 23.76,
-    "windrichtung": "West",
+    "windgeschwindigkeit_kmh": 9.72,
+    "boengeschwindigkeit_kmh": 11.88,
+    "windrichtung": "Südwest",
     "luftdruck_hpa": 1013.7,
     "uv_index": 0,
     "helligkeit_lux": 0
